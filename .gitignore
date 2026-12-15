@@ -1,0 +1,6 @@
+# never commit secrets
+*.env
+.env*
+*environment*.json
+*.postman_environment.json
+secrets/
